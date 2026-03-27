@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     ELASTICSEARCH_URL: str = "http://localhost:9200"
     
     # OpenAI Configuration
-    OPENAI_API_KEY: str = "***REMOVED***"
+    OPENAI_API_KEY: str = ""
     
     # Vector Database Configuration
     FAISS_INDEX_PATH: str = "./data/faiss_index"
