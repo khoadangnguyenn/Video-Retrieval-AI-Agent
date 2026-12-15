@@ -78,7 +78,7 @@ class Settings(BaseSettings):
     
     # Additional settings that might be in environment
     DEBUG: bool = False
-    SECRET_KEY: str = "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"
+    SECRET_KEY: str = ""  # set SECRET_KEY in .env, never commit a real key
     
     model_config = {
         "env_file": ".env",
