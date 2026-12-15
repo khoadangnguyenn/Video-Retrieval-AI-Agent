@@ -78,7 +78,7 @@ class Settings(BaseSettings):
     
     # Additional settings that might be in environment
     DEBUG: bool = False
-    SECRET_KEY: str = "***REMOVED***"
+    SECRET_KEY: str = ""  # set SECRET_KEY in .env, never commit a real key
     
     model_config = {
         "env_file": ".env",
